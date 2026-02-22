@@ -1,0 +1,614 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    width: 80%;
+    height: 100vh;
+    
+    margin: auto;
+}
+
+header nav {
+    width: 95%;
+    height: 7%;
+   
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav ul li {
+    padding: 3px 15px;
+}
+header nav ul li:nth-last-child(1){
+    border: none;
+    background: black;
+    border-radius:20px ;
+    padding: 5px 20px;
+}
+header nav ul li:nth-last-child(1) a{
+    color: white;
+}
+header nav ul li a {
+    text-decoration: none;
+    color: #121213;
+    font-size: 13px;
+    font-weight: 500;
+    transition: .3s linear;
+} 
+header nav ul li a:hover{
+    color: grey;
+}
+header nav .bi-three-dots {
+    display: none;
+}
+
+header .content {
+    position: relative;
+    width: 100%;
+    height: 93%;
+    
+}
+header .content::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 80%;
+    /* border: 1px solid #000; */
+    background:url(images/background.jpg)  no-repeat center center/cover;
+    border-radius: 10px;
+    z-index: -1;
+}
+header .content .cont_bx {
+    width: 700px;
+    height: auto;
+    color: #fff;
+    padding: 30px;
+}
+
+header .content .cont_bx h1 {
+    line-height: 40px;
+    font-weight: 700;
+    /* margin: 0; */
+    
+}
+
+header .content .cont_bx p {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgb(241, 241, 241);
+}
+header .content .cont_bx button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 2px solid #000;
+    background: #000;
+    color: #fff;
+    outline: none;
+    cursor: pointer;
+    transition: .3s linear;
+}
+/* Hình 4: Hiệu ứng hover cho nút bấm và khung trip_bx */
+header .content .cont_bx button:hover {
+    background: rgb(113, 113, 113);
+    border: 2px solid rgb(113, 113, 113);
+}
+
+header .trip_bx {
+    position: relative;
+    width: 95%;
+    height: auto;
+    margin: auto;
+    
+}
+/* Hộp tìm kiếm nằm trong trip_bx */
+header .trip_bx .search_bx {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 5px; /* Lưu ý: Ảnh ghi border: 5px, thường là border-radius */
+    box-shadow: 0px 10px 25px rgb(114, 114, 114);
+    z-index: 1;
+    padding: 10px 20px;
+}
+/* 6. Các thẻ thành phần bên trong Search Box (.card) */
+header .trip_bx .search_bx .card {
+    width: 200px;
+    height: 100%;
+    
+}
+
+header .trip_bx .search_bx .card h4 {
+    font-size: 15px;
+    margin: 0;
+    font-weight: 700;
+}
+/* 7. Icon, Input và Nút tìm kiếm chi tiết (Mới) */
+header .trip_bx .search_bx .card h4 .bi {
+    position: absolute;
+    font-size: 13px;
+    margin: 2px 0px 0px 5px;
+    transition: .3s linear;
+}
+
+header .trip_bx .search_bx .card input {
+    margin-top: 3px;
+    padding: 5px 0px;
+    border: none;
+    outline: none;
+    font-size: 13px;
+}
+
+
+header .trip_bx .search_bx input[type="button"] {
+    background: #000;
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: .3s linear;
+    cursor: pointer;
+}
+ header .trip_bx .travel_box{
+    position: relative;
+    top: 40px;
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    box-shadow: 0 25px 25px -10px rgb(109, 109, 109);
+    border-radius: 10px;
+    background: rgba(241, 241, 241, 0.285);
+    padding-bottom: 20px;
+ }
+ header .trip_bx .travel_box::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius:10px ;
+    background: rgba(241, 241, 241, 0.24);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+ }
+ header .trip_bx .travel_box h4{
+    margin: 0;
+    padding: 60px 0 15px 2.5%;
+ }
+ header .trip_bx .travel_box .cards{
+    width: 96%;
+    height: auto;
+    margin:0 auto;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+ }
+ header .trip_bx .travel_box .cards .card{
+    width: 220px;
+    height: 200px;
+    
+}
+
+header .trip_bx .travel_box .cards .card h3{
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+    margin: 5px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .trip_bx .travel_box .cards .card .img-bx{
+    width: 100%;
+    height: 60%;
+    overflow: hidden;
+    
+}
+
+header .trip_bx .travel_box .cards .card .img-bx img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+    margin-top: 10px;
+}
+
+/* hover đúng chuẩn */
+header .trip_bx .travel_box .cards .card .img-bx:hover img{
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+
+ header .trip_bx .travel_box .cards .card .btn-city{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+ }
+ 
+ header .trip_bx .travel_box .cards .card .btn-city a{
+    color: white;
+     padding: 6px 20px;
+     transition: .3s color;
+     text-decoration: none;
+ }
+  header .trip_bx .travel_box .cards .card .btn-city a:hover{
+    color: blue;
+  }
+  .offer{
+    width: 60%;
+    height: auto;
+    /*trasition này dùng cho media.css*/
+    transition: .6s linear;
+    margin: auto;
+    margin-top: 100px;
+  }
+  .offer h1{
+     text-align: center;
+     font-weight: 600;
+     margin: 0;
+  }
+  .offer p{
+    font-size: 13px;
+    text-align: center;
+    margin: 0;
+  }
+  .offer .cards {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+  }
+  .offer .cards .card{
+   
+    position: relative;
+    height: auto;
+    width: 200px;
+    margin-top: 10px;
+    
+  }
+  .offer .cards .card h3{
+    width: 140px;
+    padding: 6px 0px;
+    background: rgba(78, 78, 254, 0.645);
+    border-radius: 20px;
+    font-size: 13px;
+    display: grid;
+    place-items: center;  
+    margin: auto;
+}
+.offer .cards .card .img-text{
+    position: relative;
+    height: 250px;
+    margin-top:5px ;
+    width: 100%;
+    overflow: hidden;
+    
+    
+}
+
+.offer .cards .card .img-text img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 10px 0px 0px;
+    transition: .5s transform;
+}
+.offer .cards .card .img-text:hover img
+ {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+.offer .cards .card .img-text:hover h4{
+    display: none;
+}
+.offer .cards .card .img-text h4{
+    position: absolute;
+    font-size:9px;
+    color:white;
+    padding: 10px 5px;
+    bottom: 0;
+    margin: 0;
+}
+.offer .cards .card .img-text h4::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.14);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+    bottom: 0;
+    left: 0;
+}
+.offer .cards .card .content-bx{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 0.7px solid rgba(0, 0, 0, 0.166);
+    padding: 5px 0px;
+    border-radius: 5px 5px 10px 10px;
+    height: auto;
+
+    
+}
+/*info từng card*/
+.offer .cards .card .content-bx .price{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+.offer .cards .card .content-bx  .dayes{
+    margin: 0px ,0px;
+    color: white;
+    background-color: black;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 8px ;
+    padding: 10px;
+    transition: .3s transform;
+}
+.offer .cards .card .content-bx  .dayes:hover{
+    transform: rotate(360deg);
+}
+.offer .cards .card .content-bx  .dayes p{
+    font-size: 10px;
+}
+.offer .cards .card .content-bx  .dayes p:nth-child(1){
+    margin-bottom: 5px;
+}
+.offer .cards .card .content-bx .price .heart-chat{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.price .heart-chat .bi-heart-fill{
+    color: red;
+    font-size: 13px;
+}
+.price .heart-chat .bi-chat-left-fill{
+    color: rgb(106, 106, 244);
+    font-size: 13px;
+}
+.price .heart-chat span{
+    font-size: 13px;
+    margin-right: 15px;
+}
+.offer .cards .card .content-bx .info_price{
+    display: flex;
+    align-items: center;
+    
+
+}
+.offer .cards .card .content-bx .info_price a{
+    text-decoration: none;
+    font-size: 11px;
+    transition: .5s linear;
+    color: black;
+    margin-right: 10px;
+}
+.offer .cards .card .content-bx .info_price a:hover{
+    color: rgba(41, 41, 254, 0.733);}
+.offer .cards .card .content-bx .info_price h4{
+        font-size: 13px;
+        font-weight: 600;
+    }
+.destination{
+    width: 45%;
+    margin: auto;
+    
+    margin-top: 70px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.destination .des-bx,.img-box{
+    position: relative;
+    width: 50%;
+    
+    height: auto;
+    
+
+}
+.destination .des-bx h4{
+    margin: 10px 0px;
+    font-size: 20px;
+    color: black;
+    line-height: 10px;
+    letter-spacing: 1px;
+}
+.destination .des-bx p{
+    font-size:13px;
+
+}
+.destination .des-bx ul {
+    margin: 0;
+   
+    list-style: none;
+}
+.destination .des-bx ul li{
+    list-style: none;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 0px 0px 0px 0;
+    
+}
+.destination .des-bx h6{
+    width: 250px;
+    font-size: 12px;
+    font-weight: 500;
+    margin: 20px 0px;
+    
+}
+.destination .des-bx button{
+    font-size: 12px;
+    padding: 8px 20px ;
+    border-radius:20px ;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: .3s linear;
+}
+.destination .des-bx button:hover{
+    background: gray;
+}
+.destination .img-box img{
+    width: 100%;
+    height: 420px;
+    border-radius: 5px;
+    position: relative;
+}
+.destination .img-box .msg{
+    position: absolute;
+    top: 50%;
+    left: -10%;
+    width: 160px;
+    height: 80px;
+    background-color: white;
+    box-shadow: 0px 15px 5px 15px rgba(128, 128, 128, 0.508);
+    display: flex;
+    align-items: center;
+    padding: 0px 10px;
+    border-radius: 5px;
+}
+.destination .img-box .msg:nth-child(2){
+    position: absolute;
+    top: 10%;
+    left: 80%;
+    width: 160px;
+    height: 80px;
+    background-color: white;
+    box-shadow: 0px 15px 5px 15px rgba(128, 128, 128, 0.508);
+    display: flex;
+    align-items: center;
+    padding: 0px 10px;
+    border-radius: 5px;
+}
+.destination .img-box .msg img{
+    width: 30px;
+    height: 35%;
+}
+.destination .img-box .msg .cont{
+    margin-left: 15px;
+
+}
+.destination .img-box .msg .cont h4{
+    margin: 0;
+    font-size:15px;
+    font-weight: 500;
+}
+.destination .img-box .msg .cont .bi:nth-child(1){
+    color:red;
+    margin-right: 5px;
+    font-size: 10px;
+
+}
+.destination .img-box .msg .cont .bi:nth-child(1) span{
+    font-style: normal;
+    margin-left: 3px;
+    font-size: 12px;
+    color: grey;
+}
+.destination .img-box .msg .cont .icon .bi:last-of-type {
+    color: rgb(112,196,229);
+    margin-right: 5px;
+    font-size: 10px;
+}
+footer{
+    width: 100%;
+    height: auto;
+    background-color: rgb(249, 249, 255);
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+footer h2{
+text-align: center;
+margin: 0;
+margin-top: 25px;
+line-height: 30px;
+font-weight: 600;}
+footer p{
+text-align: center;
+width: 400px;
+font-size: 13px;
+}
+footer .input {
+    box-shadow: 0px 3px 20px -1px  gray;
+    border-radius:20px
+}
+footer .input input{
+    padding: 12px 15px ;
+    border: none;
+    outline: none;
+    font-size: 12px;
+    border-radius:20px 0px 0px 20px ;
+    background: white;
+    color:black;
+}
+footer .input button{
+    padding: 12px 20px ;
+    border: none;
+    outline: none;
+    font-size: 12px;
+    border-radius:0px 20px 20px 0px ;
+    background: black;
+    color:#fff;
+    cursor: pointer;
+    transition: .3s linear;
+    
+}
+footer .input button:hover{
+    background: grey;
+}
+footer ul{
+    list-style:none;
+    display: flex;
+   
+    justify-content: center;
+    margin-top: 30px;
+}
+footer ul li{
+    text-align: center;
+    margin-right: 36px;
+    font-weight: bold;
+}
+footer ul li h6{
+    font-size: 11px;
+    font-weight: 600;
+    max-width: 120px;
+    border-top: 1px solid black;
+    margin: 0;
+    line-height: 18px;
+    padding-top: 3px;
+    
+}
